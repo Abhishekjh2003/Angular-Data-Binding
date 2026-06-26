@@ -1,0 +1,45 @@
+<h1>Data Binding Example</h1>
+
+<hr>
+
+<!-- 1. Interpolation -->
+<h2>Interpolation</h2>
+
+<p>Employee Name : {{ name }}</p>
+<p>Employee ID : {{ id }}</p>
+
+<hr>
+
+<!-- 2. Property Binding -->
+<h2>Property Binding</h2>
+
+<img [src]="imageUrl" width="200">
+
+<br><br>
+
+<button [disabled]="isButtonDisabled">
+  Save Employee
+</button>
+
+<hr>
+
+<!-- 3. Event Binding -->
+<h2>Event Binding</h2>
+
+<button (click)="updateMessage()">
+  Click Here
+</button>
+
+<p>{{ message }}</p>
+
+<hr>
+
+<!-- 4. Two-way Data Binding -->
+<h2>Two-way Data Binding</h2>
+
+<input
+type="text"
+[(ngModel)]="name">
+
+<p>Updated Name : {{ name }}</p>
+<router-outlet />
